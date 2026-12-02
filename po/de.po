@@ -47,11 +47,11 @@ msgstr "Vtt-Untertitel-Unterstützung"
 
 #: data/com.jeffser.Popcorn.metainfo.xml.in:15
 msgid "Player gestures"
-msgstr ""
+msgstr "Player-Gesten"
 
 #: data/com.jeffser.Popcorn.metainfo.xml.in:16
 msgid "Picture-in-Picture playback"
-msgstr ""
+msgstr "Bild-in-Bild Wiedergabe"
 
 #: data/com.jeffser.Popcorn.metainfo.xml.in:17
 msgid "Trickplay (scrobbing thumbnails)"
