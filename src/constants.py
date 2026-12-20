@@ -99,4 +99,6 @@ def set_popcorn_version(version:str):
     global POPCORN_VERSION
     POPCORN_VERSION = version
 
-TRANSLATORS = []
+TRANSLATORS = [
+    "tct123 (German) https://github.com/tct123"
+]

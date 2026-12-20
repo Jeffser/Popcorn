@@ -27,6 +27,14 @@ HomePage | Movie Playing
 :------------------:|:-----------------:
 ![screenie1](https://jeffser.com/images/popcorn/screenie1.png) | ![screenie2](https://jeffser.com/images/popcorn/screenie4.png)
 
+## Special Thanks
+
+### Translators
+
+Language                | Contributors
+:-----------------------|:-----------
+German                 | [tct123](https://github.com/tct123)
+
 ## Legal Disclaimer
 
 - Popcorn functions strictly as a client application. All network connections and data transfers are performed exclusively at the request and authorization of the server owner. Popcorn does not independently access or host any content.
